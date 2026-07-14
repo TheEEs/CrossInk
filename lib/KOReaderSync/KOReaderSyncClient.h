@@ -1,6 +1,6 @@
 #pragma once
 #include <string>
-
+#include <cstdint>
 /**
  * Progress data from KOReader sync server.
  */
